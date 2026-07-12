@@ -1,0 +1,6 @@
+fastmcp
+pandas
+numpy
+scikit-learn
+joblib
+shap
