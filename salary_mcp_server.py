@@ -156,7 +156,8 @@ def salary_gap_analysis(
 
 # Run MCP Server
 if __name__ == "__main__":
-    #mcp.run(transport="http", host= "0.0.0.0",port=8002)
-    mcp.run()
-
-
+    import os
+    # Render provides the port to bind to via the PORT environment variable.
+    port = int(os.environ.get("PORT", 8000))
+    # Use SSE transport for remote web hosting on Render
+    mcp.run(transport="sse", host="0.0.0.0", port=port)

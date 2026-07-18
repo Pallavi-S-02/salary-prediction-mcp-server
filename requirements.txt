@@ -4,3 +4,6 @@ numpy
 scikit-learn
 joblib
 shap
+uvicorn
+sse-starlette
+starlette
